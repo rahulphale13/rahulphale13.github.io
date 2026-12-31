@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ================= SEO METADATA =================
+       These tags help Google and social media understand the page.
+       Update the description text if your focus changes later. -->
+  <title>Ram Prakash Phale | Computer Science Engineering Student</title>
+  <meta name="description" content="Portfolio of Ram Prakash Phale, a Computer Science Engineering student focused on software development, artificial intelligence and machine learning." />
+  <meta name="author" content="Ram Prakash Phale" />
+  <meta name="keywords" content="Ram Prakash Phale, portfolio, computer science, software development, AI, machine learning, student developer" />
+
+  <!-- Open Graph tags: control the preview when the link is shared -->
+  <meta property="og:title" content="Ram Prakash Phale | Computer Science Engineering Student" />
+  <meta property="og:description" content="Building ideas into technology. Portfolio of a CS engineering student focused on software development and AI/ML." />
+  <meta property="og:type" content="website" />
+  <!-- TODO: after deploying, set this to https://rahulphale13.github.io/ -->
+  <meta property="og:url" content="https://rahulphale13.github.io/" />
+
+  <meta name="theme-color" content="#0a0c10" />
+
+  <!-- Favicon placeholder (a simple gradient "RP" mark).
+       Replace assets/icons/favicon.svg with your own file to change it. -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Fonts: Sora for headings, Inter for body text.
+       If these fail to load, the site falls back to system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Lets keyboard users jump straight to the content -->
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">RP<span class="brand-dot">.</span></a>
+
+      <!-- Desktop menu. Mobile uses the same links inside #nav-menu. -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger button: only visible on small screens (see style.css) -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero section" id="home">
+      <!-- Decorative background glows; hidden for users who prefer less motion -->
+      <div class="glow glow-one" aria-hidden="true"></div>
+      <div class="glow glow-two" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left column: text -->
+        <div class="hero-text">
+          <p class="hero-kicker reveal">Hello, I'm</p>
+          <h1 class="hero-title reveal">Ram Prakash <span class="gradient-text">Phale</span></h1>
+          <p class="hero-subtitle reveal">Computer Science Engineering Student</p>
+
+          <p class="hero-quote reveal">&ldquo;Building ideas into technology.&rdquo;</p>
+          <p class="hero-intro reveal">
+            I'm a Computer Science Engineering student passionate about software development,
+            artificial intelligence and building practical solutions to real-world problems.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <!-- Social links. All hrefs are real, working profile URLs. -->
+          <div class="hero-socials reveal">
+            <a class="social-link" href="mailto:ramphale13@gmail.com" aria-label="Email Ram Prakash Phale">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm0 2.9V17h16V9.9l-8 5-8-5z"/></svg>
+            </a>
+            <a class="social-link" href="https://github.com/rahulphale13" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/ram-phale/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/_rxhul_13/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: profile photo placeholder.
+             To use your real photo, just save it as assets/images/profile.jpg
+             (script.js looks for that file first and falls back to this placeholder). -->
+        <div class="hero-photo reveal">
+          <img id="profile-photo" src="assets/images/profile-placeholder.png"
+               alt="Profile photo placeholder for Ram Prakash Phale"
+               width="360" height="360" />
+          <div class="photo-ring" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container narrow">
+        <p class="section-kicker reveal">About</p>
+        <h2 class="section-title reveal">About Me</h2>
+
+        <div class="about-card reveal">
+          <p>
+            I'm <strong>Ram Prakash Phale</strong>, a second-year
+            <strong>B.E. Computer Science Engineering</strong> student at
+            Yashwantrao Bhonsale Institute of Technology, Sawantwadi, Maharashtra.
+          </p>
+          <p>
+            My main interests are <strong>software development</strong> and
+            <strong>artificial intelligence / machine learning</strong>. Right now I'm focused on
+            strengthening my foundations: programming, data structures and algorithms, and the
+            practical side of building software that works.
+          </p>
+          <p>
+            I enjoy learning new technologies and turning ideas into practical projects.
+            My long-term ambition is to build useful technology products and keep growing
+            as a technology professional.
+          </p>
+
+          <!-- Quick facts shown as small badges; edit these in index.html -->
+          <ul class="facts">
+            <li>B.E. CSE &middot; 2nd Year</li>
+            <li>Software Development</li>
+            <li>AI / Machine Learning</li>
+            <li>Sawantwadi, Maharashtra, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS =================
+         Cards are generated by script.js from the SKILLS list,
+         so adding a technology later means editing one line there. -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-kicker reveal">Skills</p>
+        <h2 class="section-title reveal">Technical Skills</h2>
+        <p class="section-note reveal">Technologies I'm learning and practicing &mdash; not expert-level claims.</p>
+
+        <div class="skills-grid" id="skills-grid"><!-- filled by script.js --></div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS =================
+         Cards are generated by script.js from the PROJECTS list. -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-kicker reveal">Projects</p>
+        <h2 class="section-title reveal">My Projects</h2>
+        <p class="section-note reveal">Personal projects I'm building while I learn. Some are still in development.</p>
+
+        <div class="projects-grid" id="projects-grid"><!-- filled by script.js --></div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section section-alt" id="education">
+      <div class="container narrow">
+        <p class="section-kicker reveal">Education</p>
+        <h2 class="section-title reveal">Education</h2>
+
+        <article class="education-card reveal">
+          <div class="education-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V16h2V9L12 3zM5 13.2V17c0 1.7 3.1 3 7 3s7-1.3 7-3v-3.8l-7 3.8-7-3.8z"/></svg>
+          </div>
+          <div>
+            <h3>B.E. Computer Science Engineering</h3>
+            <p class="education-school">Yashwantrao Bhonsale Institute of Technology</p>
+            <ul class="education-meta">
+              <li>Currently in: Second Year</li>
+              <li>Location: Sawantwadi, Maharashtra, India</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CURRENTLY EXPLORING =================
+         Items are generated by script.js from the LEARNING list. -->
+    <section class="section" id="learning">
+      <div class="container narrow">
+        <p class="section-kicker reveal">Learning</p>
+        <h2 class="section-title reveal">Currently Exploring</h2>
+        <p class="section-note reveal">Topics I'm actively studying &mdash; interests, not completed qualifications.</p>
+
+        <ul class="learning-list reveal" id="learning-list"><!-- filled by script.js --></ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container narrow contact-card reveal">
+        <p class="section-kicker">Contact</p>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-text">
+          I'm always open to talking about software development, AI/ML,
+          internships or collaborating on a project. The fastest way to reach me is email.
+        </p>
+
+        <!-- Contact details list -->
+        <ul class="contact-list">
+          <li><span>Name</span><strong>Ram Prakash Phale</strong></li>
+          <li><span>Email</span><a href="mailto:ramphale13@gmail.com">ramphale13@gmail.com</a></li>
+          <li><span>GitHub</span><a href="https://github.com/rahulphale13" target="_blank" rel="noopener noreferrer">github.com/rahulphale13</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ram-phale/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ram-phale</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/_rxhul_13/" target="_blank" rel="noopener noreferrer">instagram.com/_rxhul_13</a></li>
+        </ul>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:ramphale13@gmail.com">Email Me</a>
+          <a class="btn btn-ghost" href="https://github.com/rahulphale13" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/ram-phale/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/_rxhul_13/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Ram Prakash Phale</p>
+
+      <!-- PLACEHOLDER: resume button. Once assets/resume/resume.pdf exists,
+           script.js automatically turns this into a normal download button. -->
+      <a class="btn btn-small btn-ghost" id="resume-btn"
+         href="assets/resume/resume.pdf" download
+         aria-disabled="true" title="Resume placeholder &mdash; add assets/resume/resume.pdf to enable">
+        Resume (coming soon)
+      </a>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button; hidden until the user scrolls down -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

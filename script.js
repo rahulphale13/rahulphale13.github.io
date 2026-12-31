@@ -16,7 +16,7 @@
 const CONFIG = {
   // Your real photo. Drop a square photo at assets/images/profile.jpg
   // and it is used automatically; otherwise the placeholder stays.
-  photoPath: "assets/images/profile.jpg",
+  photoPath: "assets/images/profilepic.jpeg",
 
   // Your resume. Drop your PDF at assets/resume/resume.pdf and the
   // footer button automatically becomes a working download.
